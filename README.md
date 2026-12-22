@@ -18,5 +18,4 @@ The instructor's dataset URL is not visible in the provided screenshots. This pr
 - Project_Report.pdf: summary of actual results
 - Video_Guide.md: suggested recording outline
 
-## Submission
-Create a GitHub repository and upload these files. Record your own 5–10 minute face-and-screen explanation and submit an unlisted YouTube or shareable Google Drive link. Add your student details in the notebook and report as needed. No repository or video has been created for you.
+
